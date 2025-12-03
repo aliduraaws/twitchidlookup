@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Twitch ID Lookup</title>
+    <script src="popup.js" defer></script>
+    <style>
+      body { 
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; 
+        padding: 10px; 
+        width: 250px; 
+        background-color: #1a1a1a; 
+        color: #ffffff; 
+      }
+      input, button { 
+        width: 100%; 
+        margin-top: 10px; 
+        background-color: #2d2d2d; 
+        color: #ffffff; 
+        border: 1px solid #444; 
+        padding: 8px; 
+        border-radius: 4px; 
+        box-sizing: border-box; 
+      }
+      button {
+        background-color: #6441a5;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #7c4dbd;
+      }
+      input::placeholder {
+        color: #aaa;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Username to User ID</h3>
+    <input type="text" id="username" placeholder="Enter Twitch username" />
+    <button id="lookup">Get User ID</button>
+    <p id="result"></p>
+  </body>
+</html>
